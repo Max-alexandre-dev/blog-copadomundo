@@ -23,10 +23,11 @@ themeToggle.addEventListener("click", () => {
   const isDarkMode = body.classList.contains("dark-mode");
 
   html.setAttribute("data-bs-theme", isDarkMode ? "dark" : "light");
+  themeToggle.setAttribute("aria-label", isDarkMode ? "Ativar tema claro" : "Ativar tema escuro");
 
   themeToggle.innerHTML = isDarkMode
     ? '<i class="bi bi-sun"></i><span>Claro</span>'
-    : '<i class="bi bi-moon-stars"></i><span>Tema</span>';
+    : '<i class="bi bi-moon-stars"></i><span>Escuro</span>';
 });
 
 // ===============================
@@ -43,7 +44,7 @@ filterButtons.forEach((button) => {
       const itemCategory = item.getAttribute("data-category");
 
       if (selectedCategory === "todos" || selectedCategory === itemCategory) {
-        item.style.display = "block";
+        item.style.display = "";
 
         setTimeout(() => {
           item.style.opacity = "1";
@@ -75,7 +76,7 @@ readMoreButtons.forEach((button) => {
     modalTitle.textContent = title;
     modalText.textContent = text;
 
-    const newsModal = new bootstrap.Modal(document.getElementById("newsModal"));
+    const newsModal = bootstrap.Modal.getOrCreateInstance(document.getElementById("newsModal"));
     newsModal.show();
   });
 });
@@ -98,7 +99,7 @@ newsletterForm.addEventListener("submit", (event) => {
     return;
   }
 
-  showMessage("Cadastro realizado com sucesso! Obrigado por acompanhar o CopaBlog.", "success");
+  showMessage("Cadastro realizado com sucesso. Obrigado por acompanhar o CopaBlog.", "success");
   emailInput.value = "";
 });
 
@@ -139,7 +140,9 @@ const navbarCollapse = document.getElementById("menuPrincipal");
 navLinks.forEach((link) => {
   link.addEventListener("click", () => {
     if (navbarCollapse.classList.contains("show")) {
-      const collapse = new bootstrap.Collapse(navbarCollapse);
+      const collapse = bootstrap.Collapse.getOrCreateInstance(navbarCollapse, {
+        toggle: false,
+      });
       collapse.hide();
     }
   });
