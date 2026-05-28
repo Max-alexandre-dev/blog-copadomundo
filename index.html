@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>CopaBlog 2026 | Notícias de Futebol</title>
+
+  <!-- SEO básico -->
+  <meta
+    name="description"
+    content="CopaBlog 2026 é um portal de notícias, análises e curiosidades sobre futebol, Copa do Mundo, seleção brasileira e grandes personagens do esporte."
+  />
+
+  <!-- Bootstrap 5.3.8 -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS próprio -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-black d-flex align-items-center gap-2" href="#inicio">
+        <span class="brand-icon">
+          <i class="bi bi-trophy-fill"></i>
+        </span>
+        <span>CopaBlog <strong>2026</strong></span>
+      </a>
+
+      <button
+        class="navbar-toggler border-0 shadow-none"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menuPrincipal"
+        aria-controls="menuPrincipal"
+        aria-expanded="false"
+        aria-label="Abrir menu"
+      >
+        <i class="bi bi-list fs-1"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link active" href="#inicio">Início</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#noticias">Notícias</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#categorias">Categorias</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#curiosidades">Curiosidades</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#sobre">Sobre</a>
+          </li>
+
+          <li class="nav-item ms-lg-2">
+            <button id="themeToggle" class="btn btn-theme" type="button">
+              <i class="bi bi-moon-stars"></i>
+              <span>Tema</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="inicio" class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100 py-5">
+        <div class="col-lg-7">
+          <div class="hero-badge mb-4">
+            <i class="bi bi-lightning-charge-fill"></i>
+            Notícias e análises sobre futebol mundial
+          </div>
+
+          <h1 class="hero-title">
+            A Copa do Mundo começa aqui.
+          </h1>
+
+          <p class="hero-description">
+            Notícias, curiosidades, seleção brasileira, jogadores históricos e informações sobre o maior torneio de futebol do planeta.
+          </p>
+
+          <div class="d-flex flex-column flex-sm-row gap-3 mt-4">
+            <a href="#noticias" class="btn btn-primary-custom btn-lg">
+              Ver notícias
+              <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+
+            <a href="#sobre" class="btn btn-outline-light btn-lg">
+              Sobre o portal
+            </a>
+          </div>
+
+          <div class="hero-stats mt-5">
+            <div>
+              <strong>48</strong>
+              <span>Seleções</span>
+            </div>
+
+            <div>
+              <strong>3</strong>
+              <span>Países-sede</span>
+            </div>
+
+            <div>
+              <strong>104</strong>
+              <span>Jogos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5 mt-5 mt-lg-0">
+          <div class="hero-card">
+            <div class="hero-card-top">
+              <span class="badge text-bg-warning">Destaque</span>
+              <span class="text-white-50">Copa 2026</span>
+            </div>
+
+            <h2>Rumo ao maior mundial da história</h2>
+
+            <p>
+              A edição de 2026 terá um novo formato, mais seleções e será disputada em três países: Estados Unidos, México e Canadá.
+            </p>
+
+            <div class="hero-card-footer">
+              <div>
+                <small>Categoria</small>
+                <strong>Copa do Mundo</strong>
+              </div>
+
+              <i class="bi bi-globe-americas"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SOBRE RESUMIDO -->
+  <section class="section-padding about-strip">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="section-kicker">Portal esportivo</span>
+          <h2 class="section-title">
+            Informação clara para quem acompanha futebol.
+          </h2>
+          <p class="section-text">
+            O CopaBlog 2026 reúne notícias, contexto histórico e curiosidades sobre futebol internacional, com foco especial na Copa do Mundo e na seleção brasileira.
+          </p>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="tech-box">
+            <div class="tech-item">
+              <i class="bi bi-filetype-html"></i>
+              <span>HTML</span>
+            </div>
+
+            <div class="tech-item">
+              <i class="bi bi-filetype-css"></i>
+              <span>CSS</span>
+            </div>
+
+            <div class="tech-item">
+              <i class="bi bi-filetype-js"></i>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="tech-item">
+              <i class="bi bi-bootstrap-fill"></i>
+              <span>Bootstrap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTÍCIAS -->
+  <section id="noticias" class="section-padding">
+    <div class="container">
+      <div class="section-heading text-center mb-5">
+        <span class="section-kicker">Últimas publicações</span>
+        <h2 class="section-title">
+          Notícias em destaque
+        </h2>
+        <p class="section-text mx-auto">
+          Confira pautas em destaque sobre seleções, jogadores, estádios e histórias que movimentam o futebol mundial.
+        </p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="filter-wrapper mb-5">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="brasil">Brasil</button>
+        <button class="filter-btn" data-filter="copa">Copa</button>
+        <button class="filter-btn" data-filter="jogadores">Jogadores</button>
+        <button class="filter-btn" data-filter="historia">História</button>
+      </div>
+
+      <div class="row g-4" id="newsGrid">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4 news-item" data-category="brasil">
+          <article class="news-card">
+            <div class="news-img img-brasil"></div>
+
+            <div class="news-content">
+              <div class="news-meta">
+                <span>Brasil</span>
+                <span>5 min de leitura</span>
+              </div>
+
+              <h3>Brasil se prepara para buscar mais um título mundial</h3>
+
+              <p>
+                A seleção brasileira segue como uma das equipes mais observadas pelos torcedores antes da próxima Copa.
+              </p>
+
+              <button
+                class="read-more-btn"
+                data-title="Brasil se prepara para buscar mais um título mundial"
+                data-text="A seleção brasileira carrega uma das histórias mais fortes da Copa do Mundo. Para muitos torcedores, cada nova edição representa uma chance de reviver grandes momentos e buscar o tão sonhado hexacampeonato."
+              >
+                Ler resumo
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4 news-item" data-category="copa">
+          <article class="news-card">
+            <div class="news-img img-copa"></div>
+
+            <div class="news-content">
+              <div class="news-meta">
+                <span>Copa</span>
+                <span>4 min de leitura</span>
+              </div>
+
+              <h3>Copa de 2026 terá novo formato com 48 seleções</h3>
+
+              <p>
+                O torneio será maior e terá mais países participantes, aumentando a expectativa dos fãs.
+              </p>
+
+              <button
+                class="read-more-btn"
+                data-title="Copa de 2026 terá novo formato com 48 seleções"
+                data-text="O novo formato da Copa do Mundo amplia a participação de países e aumenta o número de jogos. Isso torna a competição mais inclusiva e cria novas oportunidades para seleções de diferentes continentes."
+              >
+                Ler resumo
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4 news-item" data-category="jogadores">
+          <article class="news-card">
+            <div class="news-img img-jogadores"></div>
+
+            <div class="news-content">
+              <div class="news-meta">
+                <span>Jogadores</span>
+                <span>6 min de leitura</span>
+              </div>
+
+              <h3>Craques que podem brilhar no próximo mundial</h3>
+
+              <p>
+                Jovens talentos e jogadores experientes devem ser protagonistas na disputa pelo título.
+              </p>
+
+              <button
+                class="read-more-btn"
+                data-title="Craques que podem brilhar no próximo mundial"
+                data-text="Toda Copa revela grandes jogadores. Além dos atletas já conhecidos, o mundial também costuma apresentar novas promessas ao futebol internacional."
+              >
+                Ler resumo
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-4 news-item" data-category="historia">
+          <article class="news-card">
+            <div class="news-img img-historia"></div>
+
+            <div class="news-content">
+              <div class="news-meta">
+                <span>História</span>
+                <span>7 min de leitura</span>
+              </div>
+
+              <h3>Momentos históricos que marcaram as Copas</h3>
+
+              <p>
+                Gols inesquecíveis, viradas emocionantes e grandes campeões fazem parte da memória do futebol.
+              </p>
+
+              <button
+                class="read-more-btn"
+                data-title="Momentos históricos que marcaram as Copas"
+                data-text="A Copa do Mundo é marcada por histórias que atravessam gerações. Cada edição deixa lembranças especiais para torcedores de vários países."
+              >
+                Ler resumo
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-6 col-lg-4 news-item" data-category="copa">
+          <article class="news-card">
+            <div class="news-img img-estadio"></div>
+
+            <div class="news-content">
+              <div class="news-meta">
+                <span>Copa</span>
+                <span>5 min de leitura</span>
+              </div>
+
+              <h3>Estádios modernos prometem grandes espetáculos</h3>
+
+              <p>
+                As arenas da competição devem receber milhares de torcedores durante o torneio.
+              </p>
+
+              <button
+                class="read-more-btn"
+                data-title="Estádios modernos prometem grandes espetáculos"
+                data-text="Os estádios são parte fundamental da experiência da Copa. Além dos jogos, eles representam cultura, tecnologia, arquitetura e paixão pelo futebol."
+              >
+                Ler resumo
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-6 col-lg-4 news-item" data-category="brasil">
+          <article class="news-card">
+            <div class="news-img img-torcida"></div>
+
+            <div class="news-content">
+              <div class="news-meta">
+                <span>Brasil</span>
+                <span>3 min de leitura</span>
+              </div>
+
+              <h3>Torcida brasileira mantém esperança no hexa</h3>
+
+              <p>
+                A paixão nacional pelo futebol aparece com força quando o assunto é Copa do Mundo.
+              </p>
+
+              <button
+                class="read-more-btn"
+                data-title="Torcida brasileira mantém esperança no hexa"
+                data-text="A torcida brasileira é conhecida pela energia, criatividade e confiança. Em toda Copa, milhões de pessoas acompanham a seleção em busca de mais um título."
+              >
+                Ler resumo
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIAS -->
+  <section id="categorias" class="section-padding categories-section">
+    <div class="container">
+      <div class="section-heading text-center mb-5">
+        <span class="section-kicker">Organização do conteúdo</span>
+        <h2 class="section-title">
+          Categorias do blog
+        </h2>
+        <p class="section-text mx-auto">
+          O conteúdo é organizado por temas para facilitar a navegação e destacar os principais assuntos do futebol.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="category-card">
+            <i class="bi bi-flag-fill"></i>
+            <h3>Seleção Brasileira</h3>
+            <p>Notícias, escalações, jogadores e expectativa da torcida.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="category-card">
+            <i class="bi bi-globe2"></i>
+            <h3>Copa do Mundo</h3>
+            <p>Informações gerais sobre jogos, formato, países e competição.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="category-card">
+            <i class="bi bi-person-standing"></i>
+            <h3>Jogadores</h3>
+            <p>Craques, promessas, artilheiros e personagens importantes.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="category-card">
+            <i class="bi bi-clock-history"></i>
+            <h3>História</h3>
+            <p>Curiosidades, campeões, jogos históricos e grandes momentos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURIOSIDADES -->
+  <section id="curiosidades" class="section-padding">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="section-kicker">Você sabia?</span>
+          <h2 class="section-title">
+            Curiosidades sobre Copa do Mundo
+          </h2>
+          <p class="section-text">
+            A Copa do Mundo reúne histórias, números e personagens que ajudam a explicar por que o torneio mobiliza torcedores em todos os continentes.
+          </p>
+
+          <div class="accordion custom-accordion mt-4" id="accordionCuriosidades">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#curiosidade1"
+                >
+                  Qual país tem mais títulos de Copa?
+                </button>
+              </h2>
+              <div
+                id="curiosidade1"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#accordionCuriosidades"
+              >
+                <div class="accordion-body">
+                  O Brasil é o maior campeão da história da Copa do Mundo, com cinco títulos conquistados.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#curiosidade2"
+                >
+                  Por que a Copa é tão importante?
+                </button>
+              </h2>
+              <div
+                id="curiosidade2"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionCuriosidades"
+              >
+                <div class="accordion-body">
+                  Porque reúne seleções de vários continentes e movimenta torcedores, culturas e histórias diferentes em uma competição global.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#curiosidade3"
+                >
+                  O que muda na Copa de 2026?
+                </button>
+              </h2>
+              <div
+                id="curiosidade3"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionCuriosidades"
+              >
+                <div class="accordion-body">
+                  A competição terá mais seleções participantes, ampliando o número de jogos e dando oportunidade para mais países disputarem o torneio.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="highlight-panel">
+            <span class="panel-label">Especial</span>
+
+            <h3>Rumo ao Hexa</h3>
+
+            <p>
+              O Brasil é sempre uma das seleções mais acompanhadas quando o assunto é Copa do Mundo. A história da camisa amarela ajuda a criar expectativa em cada edição.
+            </p>
+
+            <ul>
+              <li>
+                <i class="bi bi-check-circle-fill"></i>
+                Maior campeão da história
+              </li>
+
+              <li>
+                <i class="bi bi-check-circle-fill"></i>
+                Torcida apaixonada
+              </li>
+
+              <li>
+                <i class="bi bi-check-circle-fill"></i>
+                Grandes jogadores revelados ao mundo
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="section-padding gallery-section">
+    <div class="container">
+      <div class="section-heading text-center mb-5">
+        <span class="section-kicker">Galeria</span>
+        <h2 class="section-title">
+          Imagens do universo do futebol
+        </h2>
+        <p class="section-text mx-auto">
+          Registros visuais que reforçam a atmosfera dos estádios, das torcidas e dos grandes momentos do futebol.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="gallery-card gallery-1">
+            <span>Estádios</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="gallery-card gallery-2">
+            <span>Torcida</span>
+          </div>
+        </div>
+
+        <div class="col-md-12 col-lg-4">
+          <div class="gallery-card gallery-3">
+            <span>Campeões</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-box">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <span class="section-kicker text-warning">Newsletter</span>
+            <h2>Receba novidades do CopaBlog</h2>
+            <p>
+              Cadastre seu e-mail para acompanhar destaques, análises e curiosidades sobre futebol mundial.
+            </p>
+          </div>
+
+          <div class="col-lg-6">
+            <form id="newsletterForm" class="newsletter-form">
+              <div class="input-group">
+                <input
+                  id="emailInput"
+                  type="email"
+                  class="form-control"
+                  placeholder="Digite seu e-mail"
+                  aria-label="E-mail"
+                />
+                <button class="btn btn-warning fw-bold" type="submit">
+                  Cadastrar
+                </button>
+              </div>
+
+              <small id="formMessage" class="form-message"></small>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE O PORTAL -->
+  <section id="sobre" class="section-padding">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <span class="section-kicker">Apresentação</span>
+          <h2 class="section-title">
+            Sobre o CopaBlog 2026
+          </h2>
+
+          <p class="section-text">
+            O CopaBlog 2026 é um portal editorial voltado a notícias, análises e curiosidades sobre futebol mundial. A cobertura destaca Copa do Mundo, seleção brasileira, jogadores, bastidores e histórias que ajudam a entender o esporte.
+          </p>
+
+          <p class="section-text">
+            A experiência foi pensada para leitura rápida, navegação responsiva e interação simples, mantendo uma identidade visual inspirada no universo do futebol.
+          </p>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="project-info-card">
+            <h3>Recursos implementados</h3>
+
+            <div class="info-list">
+              <div>
+                <i class="bi bi-check2-circle"></i>
+                Layout responsivo
+              </div>
+
+              <div>
+                <i class="bi bi-check2-circle"></i>
+                Menu mobile
+              </div>
+
+              <div>
+                <i class="bi bi-check2-circle"></i>
+                Filtro de notícias
+              </div>
+
+              <div>
+                <i class="bi bi-check2-circle"></i>
+                Modo claro e escuro
+              </div>
+
+              <div>
+                <i class="bi bi-check2-circle"></i>
+                Formulário com validação
+              </div>
+
+              <div>
+                <i class="bi bi-check2-circle"></i>
+                Botão voltar ao topo
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DE NOTÍCIA -->
+  <div
+    class="modal fade"
+    id="newsModal"
+    tabindex="-1"
+    aria-labelledby="newsModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content custom-modal">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="newsModalLabel">Resumo da notícia</h1>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Fechar"
+          ></button>
+        </div>
+
+        <div class="modal-body">
+          <p id="newsModalText"></p>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-dark" data-bs-dismiss="modal">
+            Fechar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTÃO VOLTAR AO TOPO -->
+  <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-md-6">
+          <h3>CopaBlog 2026</h3>
+          <p>
+            CopaBlog 2026 — Notícias, análises e curiosidades sobre futebol mundial.
+          </p>
+        </div>
+
+        <div class="col-md-6 text-md-end">
+          <p class="mb-1">
+            Portal independente de conteúdo esportivo
+          </p>
+          <small>
+            HTML • CSS • JavaScript • Bootstrap
+          </small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS próprio -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
